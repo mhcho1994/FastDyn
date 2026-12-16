@@ -409,7 +409,7 @@ fastdyn_setup_main() {
   local qemu_ref="${FASTDYN_QEMU_REF:-fastdyn}"
   local libhw_root="$repo_root/../libhw"
   local optifuzz_root="$repo_root/../banquo"
-  local optifuzz_repo="${FASTDYN_OPTIFUZZ_BANQUO_REPO:-https://github.com/michaelprooney/banquo.git}"
+  local optifuzz_repo="${FASTDYN_OPTIFUZZ_BANQUO_REPO:-https://github.com/boardrunner2049/banquo.git}"
   local optifuzz_ref="${FASTDYN_OPTIFUZZ_BANQUO_REF:-banquo-parser-impl}"
   local update_submodules="true"
   local build_rumoca="false"
